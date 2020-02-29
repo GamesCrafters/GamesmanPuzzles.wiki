@@ -38,4 +38,4 @@ def doMove(self, move, **kwargs):
     newPuzzle.stacks = stacks
     return newPuzzle        
 ```
-[Next step: Implementing generateMoves](Moves.md)
+[Next step: Implementing generateMoves](Moves)
